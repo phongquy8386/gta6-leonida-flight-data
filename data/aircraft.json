@@ -1,0 +1,224 @@
+{
+  "source": "https://gta6.fly/aircraft/",
+  "api": "https://gta6.fly/data/aircraft.json",
+  "updatedAt": "2026-12-26",
+  "count": 12,
+  "aircraft": [
+    {
+      "slug": "p996-lazer",
+      "name": "Hauners P-996 Lazer",
+      "classTag": "Jet",
+      "role": "Military Fighter Jet",
+      "wantedRisk": "★★★★★ (5-6 Stars)",
+      "stats": {
+        "speed": 98,
+        "agility": 95,
+        "armor": 55,
+        "shortStrip": 72,
+        "tracker": true
+      },
+      "whereToFind": "Open hangars and taxi pads inside Mile Zero Air Station on Goose Key (southwest Leonida, rebranded from GTA V JoBuilt to Hauners). Accessible right after \"Gone Fishing\".",
+      "handling": "Blistering climb and crisp roll, though you hit the ~2,700 ft ceiling fast. Military jets carry a tracker and gimbaled MGs instead of old fixed autocannons.",
+      "bestFor": "High-heat dogfights, supersonic map crossings, and skyscraper threading.",
+      "url": "https://gta6.fly/aircraft/p996-lazer/"
+    },
+    {
+      "slug": "747-jumbo-jet",
+      "name": "Commercial 747 Jumbo Jet",
+      "classTag": "Commercial",
+      "role": "Heavy Wide-Body Airliner",
+      "wantedRisk": "★★★★☆ (4-5 Stars)",
+      "stats": {
+        "speed": 78,
+        "agility": 22,
+        "armor": 72,
+        "shortStrip": 15,
+        "tracker": false
+      },
+      "whereToFind": "Heavy passenger gates and main runways at Vice City International Airport (VCIA). Press Triangle/Y by the nose wheel (yes, still a black-screen teleport into the cockpit).",
+      "handling": "Needs nearly the whole runway to rotate, and jet blast flings cop cars behind you. Scrambled fighters pull alongside your wing ordering you to land before shooting.",
+      "bestFor": "VCIA runway heists, Vice Beach sand landings, and testing fighter escort AI.",
+      "url": "https://gta6.fly/aircraft/747-jumbo-jet/"
+    },
+    {
+      "slug": "shamal-business-jet",
+      "name": "Buckingham Shamal",
+      "classTag": "Commercial",
+      "role": "Twin-Engine VIP Business Jet",
+      "wantedRisk": "★★★☆☆ (0-3 Stars)",
+      "stats": {
+        "speed": 86,
+        "agility": 68,
+        "armor": 48,
+        "shortStrip": 58,
+        "tracker": false
+      },
+      "whereToFind": "Executive south apron at VCIA and select regional hangars. As Swiss001 found, one civilian jet variant can actually be kept without military trackers.",
+      "handling": "Way quicker off the ground than the 747 with clean cockpit visibility and smooth rudder authority.",
+      "bestFor": "Fast VIP hops across all 11 Leonida strips and container-ship deck landings.",
+      "url": "https://gta6.fly/aircraft/shamal-business-jet/"
+    },
+    {
+      "slug": "mammoth-dodo",
+      "name": "Mammoth Dodo Seaplane",
+      "classTag": "Seaplane",
+      "role": "Twin-Float Bush Seaplane",
+      "wantedRisk": "☆☆☆☆☆ (0 Stars)",
+      "stats": {
+        "speed": 56,
+        "agility": 64,
+        "armor": 42,
+        "shortStrip": 88,
+        "tracker": false
+      },
+      "whereToFind": "First spotted in the Dec 2023 Trailer 1! Parked at Key Lento piers, Grassrivers swamp docks, and northern bay coves with 0 stars.",
+      "handling": "Retractable gear inside the pontoons lets it splash down on water OR roll onto paved runways cleanly.",
+      "bestFor": "Island-hopping the Keys, Grassrivers swamp landings, and 0-star Chapter 1 exploring.",
+      "url": "https://gta6.fly/aircraft/mammoth-dodo/"
+    },
+    {
+      "slug": "buckingham-supervolito",
+      "name": "Buckingham SuperVolito",
+      "classTag": "Helicopter",
+      "role": "Rooftop Luxury Chopper",
+      "wantedRisk": "★☆☆☆☆ (0-1 Star)",
+      "stats": {
+        "speed": 79,
+        "agility": 82,
+        "armor": 38,
+        "shortStrip": 100,
+        "tracker": false
+      },
+      "whereToFind": "Downtown Vice City and Ocean Beach hotel rooftops marked with [H]. Walk through the main lobby and take the elevator up.",
+      "handling": "Fast cruise speed for 4K skyline shots. Turn \"Follow Roll\" ON in camera settings to tame the stiff drone-style auto-hover.",
+      "bestFor": "Vice City night flyovers and quick rooftop-to-rooftop hops.",
+      "url": "https://gta6.fly/aircraft/buckingham-supervolito/"
+    },
+    {
+      "slug": "coast-guard-heli",
+      "name": "Coast Guard Rescue Chopper",
+      "classTag": "Helicopter",
+      "role": "Maritime Search & Rescue Heli",
+      "wantedRisk": "☆☆☆☆☆ (0 Stars via Boat)",
+      "stats": {
+        "speed": 68,
+        "agility": 72,
+        "armor": 62,
+        "shortStrip": 100,
+        "tracker": false
+      },
+      "whereToFind": "Coast Guard station pad just south of Port Gellhorn. Approach from the water in a boat to board with 0 wanted stars.",
+      "handling": "Stable heavy rotor feel built for ocean hover and coastal wind gusts.",
+      "bestFor": "Zero-heat early helicopter runs along the western Leonida coast.",
+      "url": "https://gta6.fly/aircraft/coast-guard-heli/"
+    },
+    {
+      "slug": "nagasaki-sea-sparrow",
+      "name": "Nagasaki Sea Sparrow",
+      "classTag": "Helicopter",
+      "role": "Light Amphibious Chopper",
+      "wantedRisk": "☆☆☆☆☆ (0 Stars)",
+      "stats": {
+        "speed": 66,
+        "agility": 86,
+        "armor": 32,
+        "shortStrip": 100,
+        "tracker": false
+      },
+      "whereToFind": "Key Lento docks in the Leonida Keys and Grassrivers piers. Classic Vice City heritage bird.",
+      "handling": "Tiny footprint lets you set pontoons down in narrow swamp creeks. Watch fuel with D-pad Down since there are no heli gas pumps.",
+      "bestFor": "Turquoise sandbar skimming across the Leonida Keys.",
+      "url": "https://gta6.fly/aircraft/nagasaki-sea-sparrow/"
+    },
+    {
+      "slug": "valkyrie-attack-heli",
+      "name": "Buckingham Valkyrie & Buzzard",
+      "classTag": "Helicopter",
+      "role": "Military Attack Helicopters",
+      "wantedRisk": "★★★★★ (5 Stars)",
+      "stats": {
+        "speed": 76,
+        "agility": 80,
+        "armor": 82,
+        "shortStrip": 100,
+        "tracker": true
+      },
+      "whereToFind": "Guarded pads inside Mile Zero Air Station. Note for longtime fans: the Hunter gunship is still absent in the launch build.",
+      "handling": "Nimble low-level strafing platform with turret-style guns, though fighter jets will hunt you fast once you clear Goose Key.",
+      "bestFor": "Bridge weaving and testing how long you can survive 5-6 star air response.",
+      "url": "https://gta6.fly/aircraft/valkyrie-attack-heli/"
+    },
+    {
+      "slug": "mallard-stunt-plane",
+      "name": "Western Mallard & Blazing Mallard",
+      "classTag": "Prop",
+      "role": "Single-Prop Aerobatic Stunt Plane",
+      "wantedRisk": "☆☆☆☆☆ (0 Stars)",
+      "stats": {
+        "speed": 70,
+        "agility": 99,
+        "armor": 30,
+        "shortStrip": 84,
+        "tracker": false
+      },
+      "whereToFind": "Regional airstrips including Port Gellhorn and northern county strips.",
+      "handling": "Fastest roll rate of any prop plane in GTA 6. Built for knife-edge passes, inverted bridge runs, and tight barnstorming.",
+      "bestFor": "Vice City skyscraper slaloms, bridge challenges, and spot landings.",
+      "url": "https://gta6.fly/aircraft/mallard-stunt-plane/"
+    },
+    {
+      "slug": "mammatus-light-plane",
+      "name": "JoBuilt Mammatus & Crop Duster",
+      "classTag": "Prop",
+      "role": "High-Wing Trainer & Duster",
+      "wantedRisk": "☆☆☆☆☆ (0 Stars)",
+      "stats": {
+        "speed": 52,
+        "agility": 62,
+        "armor": 35,
+        "shortStrip": 86,
+        "tracker": false
+      },
+      "whereToFind": "Open dirt strips at Key Lento, Port Gellhorn, and Ambrosia farmland.",
+      "handling": "Ultra-low stall speed makes it the safest classroom to get used to Square/Circle (X/B) rudders.",
+      "bestFor": "First 15 minutes of Chapter 1 map unfogging and short-field landings.",
+      "url": "https://gta6.fly/aircraft/mammatus-light-plane/"
+    },
+    {
+      "slug": "vcpd-maverick",
+      "name": "VCPD Police Maverick",
+      "classTag": "Helicopter",
+      "role": "Law Enforcement Searchlight Chopper",
+      "wantedRisk": "★★★☆☆ (3 Stars)",
+      "stats": {
+        "speed": 70,
+        "agility": 74,
+        "armor": 48,
+        "shortStrip": 100,
+        "tracker": false
+      },
+      "whereToFind": "Downtown Vice City precinct roof pad or stolen when a 3-star air unit lands on wide avenues.",
+      "handling": "Snappy urban turn rate with a working night searchlight over Vice City streets.",
+      "bestFor": "Roleplay runs and night patrols above Ocean Beach.",
+      "url": "https://gta6.fly/aircraft/vcpd-maverick/"
+    },
+    {
+      "slug": "military-transport-015a",
+      "name": "Military Heavy Transport (015A)",
+      "classTag": "Military",
+      "role": "Heavy Tactical Airlifter",
+      "wantedRisk": "★★★★★ (5 Stars)",
+      "stats": {
+        "speed": 64,
+        "agility": 30,
+        "armor": 92,
+        "shortStrip": 28,
+        "tracker": true
+      },
+      "whereToFind": "Large apron at Mile Zero Air Station alongside Lazers and ground armor.",
+      "handling": "Massive wingspan, slow climb, and absorbs more small-arms fire than civilian jets while rolling off the strip.",
+      "bestFor": "Heavy stunt challenges and seeing what fits on short dirt strips.",
+      "url": "https://gta6.fly/aircraft/military-transport-015a/"
+    }
+  ]
+}

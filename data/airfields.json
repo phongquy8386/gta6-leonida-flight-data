@@ -1,0 +1,201 @@
+{
+  "source": "https://gta6.fly/map/",
+  "api": "https://gta6.fly/data/leonida-airfields.json",
+  "updatedAt": "2026-12-26",
+  "metersPerUnit": 16.52,
+  "count": 11,
+  "airfields": [
+    {
+      "slug": "mile-zero-air-station",
+      "name": "Mile Zero Air Station",
+      "region": "Goose Key · Mariana County",
+      "pinType": "military",
+      "x": 245,
+      "y": 1046,
+      "wantedRisk": "★★★★★ (5 Stars)",
+      "isSafe0Star": false,
+      "aircraft": [
+        "Hauners P-996 Lazer",
+        "Valkyrie / Buzzard",
+        "Military Transport 015A"
+      ],
+      "approach": "Skip the front gate. Hit the dirt mound outside the southeast fence at full speed to clear the wall right beside the Lazer hangars, or fly in low and drop straight into the cockpit.",
+      "url": "https://gta6.fly/map/mile-zero-air-station/",
+      "embedUrl": "https://gta6.fly/embed/map/mile-zero-air-station/"
+    },
+    {
+      "slug": "vice-city-international-airport",
+      "name": "Vice City International Airport (VCIA)",
+      "region": "West Vice-Dale County",
+      "pinType": "airports",
+      "x": 588,
+      "y": 641,
+      "wantedRisk": "★★★★☆ (3-4 Stars)",
+      "isSafe0Star": false,
+      "aircraft": [
+        "747 Jumbo Jet",
+        "Buckingham Shamal",
+        "Cargo Jets"
+      ],
+      "approach": "Massive walkable multi-floor terminal. Stepping onto the runway triggers instant 3-4 stars: sprint a fast car to the nose wheel of a 747 or Shamal and rotate straight out over the bay.",
+      "url": "https://gta6.fly/map/vice-city-international-airport/",
+      "embedUrl": "https://gta6.fly/embed/map/vice-city-international-airport/"
+    },
+    {
+      "slug": "ocean-beach-rooftop-helipads",
+      "name": "Vice City & Ocean Beach Helipads [H]",
+      "region": "Downtown · Ocean Beach",
+      "pinType": "helipads",
+      "x": 818,
+      "y": 641,
+      "wantedRisk": "★☆☆☆☆ (0-1 Star)",
+      "isSafe0Star": false,
+      "aircraft": [
+        "Buckingham SuperVolito",
+        "Civilian Maverick"
+      ],
+      "approach": "Zoom in tight on downtown Vice City blocks to reveal rooftop [H] icons. Walk through the hotel lobby and take the elevator straight to the roof.",
+      "url": "https://gta6.fly/map/ocean-beach-rooftop-helipads/",
+      "embedUrl": "https://gta6.fly/embed/map/ocean-beach-rooftop-helipads/"
+    },
+    {
+      "slug": "coast-guard-south-port-gellhorn",
+      "name": "Coast Guard Station (0★ Boat Trick)",
+      "region": "South Port Gellhorn Coast",
+      "pinType": "seaplanes",
+      "x": 338,
+      "y": 695,
+      "wantedRisk": "☆☆☆☆☆ (0 Stars)",
+      "isSafe0Star": true,
+      "aircraft": [
+        "Coast Guard Rescue Chopper"
+      ],
+      "approach": "Verified community shortcut: drive any boat right up to the Coast Guard dock south of Port Gellhorn, climb onto the pad, and take the chopper with 0 wanted stars.",
+      "url": "https://gta6.fly/map/coast-guard-south-port-gellhorn/",
+      "embedUrl": "https://gta6.fly/embed/map/coast-guard-south-port-gellhorn/"
+    },
+    {
+      "slug": "key-lento-airstrip",
+      "name": "Key Lento Airstrip & Docks",
+      "region": "Leonida Keys",
+      "pinType": "seaplanes",
+      "x": 468,
+      "y": 1054,
+      "wantedRisk": "☆☆☆☆☆ (0 Stars)",
+      "isSafe0Star": true,
+      "aircraft": [
+        "Mammatus / Duster",
+        "Nagasaki Sea Sparrow",
+        "Mammoth Dodo"
+      ],
+      "approach": "Closest zero-star takeoff near Chapter 1 safehouses. Dirt strip has light props while adjacent piers spawn Sea Sparrows and the Mammoth Dodo.",
+      "url": "https://gta6.fly/map/key-lento-airstrip/",
+      "embedUrl": "https://gta6.fly/embed/map/key-lento-airstrip/"
+    },
+    {
+      "slug": "port-gellhorn-airstrip",
+      "name": "Port Gellhorn Regional Strip",
+      "region": "Port Gellhorn",
+      "pinType": "airports",
+      "x": 268,
+      "y": 432,
+      "wantedRisk": "☆☆☆☆☆ (0 Stars)",
+      "isSafe0Star": true,
+      "aircraft": [
+        "Western Mallard",
+        "JoBuilt Mammatus",
+        "Light Choppers"
+      ],
+      "approach": "Unfenced regional strip ideal for practicing the new face-button rudders and swapping out low-fuel aircraft.",
+      "url": "https://gta6.fly/map/port-gellhorn-airstrip/",
+      "embedUrl": "https://gta6.fly/embed/map/port-gellhorn-airstrip/"
+    },
+    {
+      "slug": "grassrivers-seaplane-piers",
+      "name": "Grassrivers Wetland Seaplane Piers",
+      "region": "Central Grassrivers",
+      "pinType": "seaplanes",
+      "x": 504,
+      "y": 818,
+      "wantedRisk": "☆☆☆☆☆ (0 Stars)",
+      "isSafe0Star": true,
+      "aircraft": [
+        "Mammoth Dodo",
+        "Nagasaki Sea Sparrow"
+      ],
+      "approach": "Wooden airboat docks deep in the Grassrivers marshland where amphibious planes and float choppers sit unguarded.",
+      "url": "https://gta6.fly/map/grassrivers-seaplane-piers/",
+      "embedUrl": "https://gta6.fly/embed/map/grassrivers-seaplane-piers/"
+    },
+    {
+      "slug": "vcpd-precinct-helipad",
+      "name": "VCPD Downtown Precinct Pad [H]",
+      "region": "Little Havana · Downtown",
+      "pinType": "helipads",
+      "x": 712,
+      "y": 622,
+      "wantedRisk": "★★★☆☆ (3 Stars)",
+      "isSafe0Star": false,
+      "aircraft": [
+        "VCPD Police Maverick"
+      ],
+      "approach": "Drop onto the roof from another chopper or climb the rear service stairs to grab the searchlight-equipped Police Maverick.",
+      "url": "https://gta6.fly/map/vcpd-precinct-helipad/",
+      "embedUrl": "https://gta6.fly/embed/map/vcpd-precinct-helipad/"
+    },
+    {
+      "slug": "vice-city-skyscraper-corridor",
+      "name": "Vice City Skyline & Container Ship Lane",
+      "region": "Vice Beach & Shipping Channel",
+      "pinType": "stunts",
+      "x": 858,
+      "y": 578,
+      "wantedRisk": "★★☆☆☆ (Varies)",
+      "isSafe0Star": false,
+      "aircraft": [
+        "P-996 Lazer",
+        "Western Mallard",
+        "747 Beach Landings"
+      ],
+      "approach": "Fly night runs between 21:00-03:00 over Ocean Beach, or head just offshore to land light planes on moving container ships.",
+      "url": "https://gta6.fly/map/vice-city-skyscraper-corridor/",
+      "embedUrl": "https://gta6.fly/embed/map/vice-city-skyscraper-corridor/"
+    },
+    {
+      "slug": "watson-ambrosia-airfields",
+      "name": "Watson Bay & Northern Strips (11 Total)",
+      "region": "Northern Leonida & Ambrosia",
+      "pinType": "airports",
+      "x": 454,
+      "y": 293,
+      "wantedRisk": "☆☆☆☆☆ (0 Stars)",
+      "isSafe0Star": true,
+      "aircraft": [
+        "Buckingham Shamal",
+        "Crop Duster",
+        "Utility Choppers"
+      ],
+      "approach": "Part of the 11 airfields pilots have mapped across Leonida. Essential northern pit-stop to swap planes since aerial fuel pumps do not exist yet.",
+      "url": "https://gta6.fly/map/watson-ambrosia-airfields/",
+      "embedUrl": "https://gta6.fly/embed/map/watson-ambrosia-airfields/"
+    },
+    {
+      "slug": "blue-ridge-skyport-kalaga",
+      "name": "Blue Ridge Skyport (Mount Kalaga)",
+      "region": "Mount Kalaga · Lummox County",
+      "pinType": "airports",
+      "x": 494,
+      "y": 156,
+      "wantedRisk": "☆☆☆☆☆ (0 Stars)",
+      "isSafe0Star": true,
+      "aircraft": [
+        "Western Mallard",
+        "JoBuilt Mammatus",
+        "Bush Seaplanes"
+      ],
+      "approach": "Northernmost mountain strip in Lummox County near Mount Kalaga. High-elevation runway surrounded by pines; great turnaround point on full-state cross-country flights.",
+      "url": "https://gta6.fly/map/blue-ridge-skyport-kalaga/",
+      "embedUrl": "https://gta6.fly/embed/map/blue-ridge-skyport-kalaga/"
+    }
+  ]
+}
